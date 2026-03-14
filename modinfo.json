@@ -1,0 +1,20 @@
+{
+  "Type": 1,
+  "TextureSize": 32,
+  "Name": "betterbearmeat",
+  "Version": "2026.3.15",
+  "NetworkVersion": null,
+  "IconPath": null,
+  "Description": "Replaces Bear bushmeat drops with red meat.",
+  "Website": "",
+  "CoreMod": false,
+  "ModID": "betterbearmeat",
+  "Authors": [
+    "pchan3"
+  ],
+  "Contributors": [],
+  "Side": "Universal",
+  "RequiredOnClient": true,
+  "RequiredOnServer": true,
+  "Dependencies": {}
+}

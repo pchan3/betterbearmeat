@@ -1,0 +1,9 @@
+[
+  {
+    "op": "replace",
+    "path": "/server/behaviors/6/drops/0/code",
+    "value": "redmeat-raw",
+    "file": "game:entities/animal/mammal/bear-adult.json",
+    "side": "Server"
+  }
+]
